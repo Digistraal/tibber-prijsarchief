@@ -51159,6 +51159,506 @@
       "startsAt": "2026-12-09T19:45:00.000+01:00",
       "total": 0.3724,
       "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-09T20:00:00.000+01:00",
+      "total": 0.3802,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-09T20:15:00.000+01:00",
+      "total": 0.3772,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-09T20:30:00.000+01:00",
+      "total": 0.3777,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-09T20:45:00.000+01:00",
+      "total": 0.3732,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-09T21:00:00.000+01:00",
+      "total": 0.3673,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-09T21:15:00.000+01:00",
+      "total": 0.3655,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-09T21:30:00.000+01:00",
+      "total": 0.3616,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-09T21:45:00.000+01:00",
+      "total": 0.3435,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-09T22:00:00.000+01:00",
+      "total": 0.3638,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-09T22:15:00.000+01:00",
+      "total": 0.3525,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-09T22:30:00.000+01:00",
+      "total": 0.3519,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-09T22:45:00.000+01:00",
+      "total": 0.3453,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-09T23:00:00.000+01:00",
+      "total": 0.3469,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-09T23:15:00.000+01:00",
+      "total": 0.3397,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-09T23:30:00.000+01:00",
+      "total": 0.3474,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-09T23:45:00.000+01:00",
+      "total": 0.3359,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T00:00:00.000+01:00",
+      "total": 0.3703,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T00:15:00.000+01:00",
+      "total": 0.3567,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T00:30:00.000+01:00",
+      "total": 0.3487,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T00:45:00.000+01:00",
+      "total": 0.3385,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T01:00:00.000+01:00",
+      "total": 0.3431,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T01:15:00.000+01:00",
+      "total": 0.3384,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T01:30:00.000+01:00",
+      "total": 0.3374,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T01:45:00.000+01:00",
+      "total": 0.3329,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T02:00:00.000+01:00",
+      "total": 0.3337,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T02:15:00.000+01:00",
+      "total": 0.3316,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T02:30:00.000+01:00",
+      "total": 0.3271,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T02:45:00.000+01:00",
+      "total": 0.322,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T03:00:00.000+01:00",
+      "total": 0.3159,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T03:15:00.000+01:00",
+      "total": 0.3166,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T03:30:00.000+01:00",
+      "total": 0.3182,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T03:45:00.000+01:00",
+      "total": 0.3124,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T04:00:00.000+01:00",
+      "total": 0.3129,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T04:15:00.000+01:00",
+      "total": 0.3057,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T04:30:00.000+01:00",
+      "total": 0.3106,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T04:45:00.000+01:00",
+      "total": 0.3157,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T05:00:00.000+01:00",
+      "total": 0.3124,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T05:15:00.000+01:00",
+      "total": 0.3221,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T05:30:00.000+01:00",
+      "total": 0.3214,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T05:45:00.000+01:00",
+      "total": 0.3324,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T06:00:00.000+01:00",
+      "total": 0.3261,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T06:15:00.000+01:00",
+      "total": 0.335,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T06:30:00.000+01:00",
+      "total": 0.3434,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T06:45:00.000+01:00",
+      "total": 0.3569,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T07:00:00.000+01:00",
+      "total": 0.3587,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T07:15:00.000+01:00",
+      "total": 0.3707,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T07:30:00.000+01:00",
+      "total": 0.3797,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T07:45:00.000+01:00",
+      "total": 0.3864,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T08:00:00.000+01:00",
+      "total": 0.3974,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T08:15:00.000+01:00",
+      "total": 0.3938,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T08:30:00.000+01:00",
+      "total": 0.3861,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T08:45:00.000+01:00",
+      "total": 0.3903,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T09:00:00.000+01:00",
+      "total": 0.4016,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T09:15:00.000+01:00",
+      "total": 0.4019,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T09:30:00.000+01:00",
+      "total": 0.3968,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T09:45:00.000+01:00",
+      "total": 0.3858,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T10:00:00.000+01:00",
+      "total": 0.3964,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T10:15:00.000+01:00",
+      "total": 0.3829,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T10:30:00.000+01:00",
+      "total": 0.3776,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T10:45:00.000+01:00",
+      "total": 0.3738,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T11:00:00.000+01:00",
+      "total": 0.3749,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T11:15:00.000+01:00",
+      "total": 0.3738,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T11:30:00.000+01:00",
+      "total": 0.3735,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T11:45:00.000+01:00",
+      "total": 0.3663,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T12:00:00.000+01:00",
+      "total": 0.363,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T12:15:00.000+01:00",
+      "total": 0.3522,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T12:30:00.000+01:00",
+      "total": 0.3506,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T12:45:00.000+01:00",
+      "total": 0.3475,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T13:00:00.000+01:00",
+      "total": 0.3505,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T13:15:00.000+01:00",
+      "total": 0.3471,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T13:30:00.000+01:00",
+      "total": 0.3406,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T13:45:00.000+01:00",
+      "total": 0.3365,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T14:00:00.000+01:00",
+      "total": 0.353,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T14:15:00.000+01:00",
+      "total": 0.3436,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T14:30:00.000+01:00",
+      "total": 0.3419,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T14:45:00.000+01:00",
+      "total": 0.336,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T15:00:00.000+01:00",
+      "total": 0.3452,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T15:15:00.000+01:00",
+      "total": 0.3453,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T15:30:00.000+01:00",
+      "total": 0.3484,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T15:45:00.000+01:00",
+      "total": 0.3508,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T16:00:00.000+01:00",
+      "total": 0.3507,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T16:15:00.000+01:00",
+      "total": 0.361,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T16:30:00.000+01:00",
+      "total": 0.363,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T16:45:00.000+01:00",
+      "total": 0.3687,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T17:00:00.000+01:00",
+      "total": 0.3725,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T17:15:00.000+01:00",
+      "total": 0.3728,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T17:30:00.000+01:00",
+      "total": 0.3691,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T17:45:00.000+01:00",
+      "total": 0.3726,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T18:00:00.000+01:00",
+      "total": 0.3727,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T18:15:00.000+01:00",
+      "total": 0.3689,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T18:30:00.000+01:00",
+      "total": 0.3679,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T18:45:00.000+01:00",
+      "total": 0.3673,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T19:00:00.000+01:00",
+      "total": 0.3681,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T19:15:00.000+01:00",
+      "total": 0.3656,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T19:30:00.000+01:00",
+      "total": 0.3595,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T19:45:00.000+01:00",
+      "total": 0.3556,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T20:00:00.000+01:00",
+      "total": 0.3578,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T20:15:00.000+01:00",
+      "total": 0.3431,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T20:30:00.000+01:00",
+      "total": 0.3409,
+      "currency": "EUR"
+    },
+    {
+      "startsAt": "2026-12-10T20:45:00.000+01:00",
+      "total": 0.3418,
+      "currency": "EUR"
     }
   ]
 }
